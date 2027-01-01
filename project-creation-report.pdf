@@ -1,0 +1,201 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 14 0 R 19 0 R] /Count 3 >>
+endobj
+5 0 obj
+<< /Length 3860 >>
+stream
+q 0.970 0.960 0.930 rg 0 0 612 792 re f Q
+q 0.190 0.360 0.290 rg 0 784 612 8 re f Q
+q 0.840 0.600 0.310 rg 58 758 34 2 re f Q
+BT /F2 8 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 741.0 Tm (NEPAL WEBSITE / PROJECT REPORT) Tj ET
+BT /F2 32 Tf 0.105 0.157 0.141 rg 1 0 0 1 58 684.0 Tm (Between Earth & Sky) Tj ET
+BT /F1 14 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 630.4 Tm (A complete build and publishing record) Tj ET
+q 0.190 0.360 0.290 rg 58 533.08 496 56 re f Q
+q 0.840 0.600 0.310 rg 58 533.08 3 56 re f Q
+BT /F2 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 74 571.1 Tm (LIVE WEBSITE) Tj ET
+BT /F1 9 Tf 0.910 0.940 0.910 rg 1 0 0 1 74 554.1 Tm (The Nepal website is publicly available from any device with internet) Tj ET
+BT /F1 9 Tf 0.910 0.940 0.910 rg 1 0 0 1 74 540.4 Tm (access. The accompanying PDF will be published beside the site.) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 516.1 Tm (Project at a glance) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 485.2 Tm (A polished, responsive introduction to Nepal, built as a standalone static website. The) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 469.3 Tm (page combines concise country facts, editorial photography, and a quiet visual style) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 453.3 Tm (inspired by Himalayan landscapes and Nepal's red, green, and saffron accents.) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 431.4 Tm (- Website: Nepal Ч Between Earth and Sky) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 413.2 Tm (- Format: One index.html file with inline CSS; no JavaScript, server, or libraries) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 395.0 Tm (- Hosting: GitHub Pages, served over HTTPS from a public GitHub repository) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 376.8 Tm (- Audience: Anyone who has the public URL can view it in a modern browser) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 358.6 Tm (What the website contains) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 327.7 Tm (- Hero: A full-width Everest photograph, title, short introduction, and jump link) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 309.5 Tm (- Country overview: Nepal's location, Kathmandu, seven provinces, eight high peaks, and) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 294.3 Tm (Lumbini) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 276.1 Tm (- Places: A Kathmandu Valley heritage feature and a high-Himalaya feature) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 257.9 Tm (- Landscape: A short explanation of the rise from the Terai plains toward the Himalaya) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 239.7 Tm (- Sources: Links to Wikipedia's Nepal article and the UNESCO World Heritage Centre) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 221.5 Tm (Design and accessibility) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 190.7 Tm (The layout uses warm paper tones, dark forest green, and a restrained saffron highlight.) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 174.7 Tm (Large serif display headings contrast with readable sans-serif body text. The content sits) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 158.8 Tm (in a centered, measured-width layout, with generous spacing and clear sections.) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 136.8 Tm (- Responsive layout: Desktop and narrow-screen breakpoints rearrange the feature cards) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 121.6 Tm (and text) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 103.4 Tm (- Semantic HTML: Landmarks, headings, navigation, and article sections give the page) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 88.2 Tm (structure) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 70.0 Tm (- Accessible images: All photographs have descriptive alternative text) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4368 >>
+stream
+q 0.970 0.960 0.930 rg 0 0 612 792 re f Q
+q 0.190 0.360 0.290 rg 0 784 612 8 re f Q
+q 0.840 0.600 0.310 rg 58 758 34 2 re f Q
+BT /F2 8 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 741.0 Tm (NEPAL WEBSITE / PROJECT REPORT) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 709.0 Tm (- Motion preference: Transitions respect prefers-reduced-motion) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 690.8 Tm (- SEO basics: A descriptive page title, viewport metadata, and search description are) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 675.6 Tm (included) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 657.4 Tm (How it was researched) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 626.6 Tm (Wikipedia's Nepal article was read for a concise country overview and fact-checking. The) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 610.6 Tm (site uses general, stable facts: Nepal is landlocked between India and China; Kathmandu is) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 594.6 Tm (its capital; it has seven federal provinces; eight of the world's fourteen peaks above) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 578.7 Tm (8,000 metres are in Nepal; and Lumbini is the birthplace of the Buddha. A UNESCO World) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 562.7 Tm (Heritage Centre page is provided as an additional reference.) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 540.8 Tm (Wikipedia Ч Nepal) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 525.3 Tm (https://en.wikipedia.org/wiki/Nepal) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 506.4 Tm (UNESCO World Heritage Centre Ч Nepal) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 491.0 Tm (https://whc.unesco.org/en/statesparties/np) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 472.0 Tm (Photography and attribution) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 441.2 Tm (Photographs are served from Wikimedia Commons and are credited on the page itself. The) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 425.2 Tm (image-credit lines link to each Commons file page and its license. The files remain hosted) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 409.3 Tm (by Wikimedia rather than copied into the project.) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 387.3 Tm (- Everest from Kala Patthar: Pavel Novak; CC BY-SA 2.5) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 369.1 Tm (Commons file page) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 353.7 Tm (https://commons.wikimedia.org/wiki/File:Everest_kalapatthar.jpg) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 334.8 Tm (License terms) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 319.3 Tm (https://creativecommons.org/licenses/by-sa/2.5/) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 300.4 Tm (- Kathmandu Durbar Square pagoda: Bijay Chaurasia; CC BY-SA 4.0) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 282.2 Tm (Commons file page) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 266.8 Tm (https://commons.wikimedia.org/wiki/File:Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 247.8 Tm (License terms) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 232.4 Tm (https://creativecommons.org/licenses/by-sa/4.0/) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 213.5 Tm (Implementation) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 182.6 Tm (The complete page is in index.html: document structure, styling, text, and image references) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 166.7 Tm (are all together. This keeps the site simple to edit and deploy on any static host. There) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 150.7 Tm (is no backend, data collection, user account, build step, or package installation.) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 128.8 Tm (- Local preview: Open index.html directly in a browser) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 110.6 Tm (- Public hosting: GitHub Pages publishes the repository's main branch from its root) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 95.4 Tm (folder) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 77.2 Tm (- Image dependency: The page needs internet access to load Commons photographs) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 522.3 219.7 535.8] /Border [0 0 0] /A << /S /URI /URI (https://en.wikipedia.org/wiki/Nepal) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 488.0 250.1 501.5] /Border [0 0 0] /A << /S /URI /URI (https://whc.unesco.org/en/statesparties/np) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 350.7 341.1 364.2] /Border [0 0 0] /A << /S /URI /URI (https://commons.wikimedia.org/wiki/File:Everest_kalapatthar.jpg) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 316.3 271.7 329.8] /Border [0 0 0] /A << /S /URI /URI (https://creativecommons.org/licenses/by-sa/2.5/) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 263.8 558.0 277.3] /Border [0 0 0] /A << /S /URI /URI (https://commons.wikimedia.org/wiki/File:Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 229.4 271.7 242.9] /Border [0 0 0] /A << /S /URI /URI (https://creativecommons.org/licenses/by-sa/4.0/) >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R] >>
+endobj
+15 0 obj
+<< /Length 3515 >>
+stream
+q 0.970 0.960 0.930 rg 0 0 612 792 re f Q
+q 0.190 0.360 0.290 rg 0 784 612 8 re f Q
+q 0.840 0.600 0.310 rg 58 758 34 2 re f Q
+BT /F2 8 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 741.0 Tm (NEPAL WEBSITE / PROJECT REPORT) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 709.0 Tm (Repository and deployment) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 678.2 Tm (The source was placed in a public repository and pushed on the main branch. GitHub Pages) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 662.2 Tm (was enabled for the repository root. The Pages build completed successfully, and the live) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 646.2 Tm (URL was fetched to confirm it serves the website.) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 624.3 Tm (- Repository: ClutchMaster98/nepal-country-guide \(public\)) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 606.1 Tm (- Branch: main) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 587.9 Tm (- Initial site commit: 29c0762 Ч Publish Nepal country website) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 569.7 Tm (Source repository) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 554.2 Tm (https://github.com/ClutchMaster98/nepal-country-guide) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 535.3 Tm (Public website) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 519.9 Tm (https://clutchmaster98.github.io/nepal-country-guide/) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 501.0 Tm (Open it from another device) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 470.1 Tm (On a phone, tablet, or another computer, open the public website link in any modern) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 454.2 Tm (browser. No login or app installation is needed to view the public page. The PDF report) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 438.2 Tm (will be available at the neighboring link below after the Pages update finishes.) Tj ET
+BT /F2 9.5 Tf 0.190 0.360 0.290 rg 1 0 0 1 68 416.2 Tm (Project report PDF) Tj ET
+BT /F1 8.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 68 400.8 Tm (https://clutchmaster98.github.io/nepal-country-guide/project-creation-report.pdf) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 381.9 Tm (To change the site later, edit index.html in the GitHub repository and push the update to) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 365.9 Tm (main; GitHub Pages will rebuild the published version. Photos are externally hosted on) Tj ET
+BT /F1 10.5 Tf 0.360 0.410 0.380 rg 1 0 0 1 58 350.0 Tm (Wikimedia Commons, so their continued availability depends on those source URLs.) Tj ET
+BT /F2 17 Tf 0.190 0.360 0.290 rg 1 0 0 1 58 328.0 Tm (Verification performed) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 297.2 Tm (- Browser preview: Rendered and reviewed the page in the integrated browser) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 279.0 Tm (- Images: Confirmed all three image elements loaded and have descriptive alt text) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 260.8 Tm (- Navigation: Checked that all in-page navigation targets resolve) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 242.6 Tm (- Layout: Checked the preview at a narrow viewport with no horizontal overflow) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 224.4 Tm (- Deployment: Confirmed the GitHub Pages build status is built and the public page) Tj ET
+BT /F1 10 Tf 0.105 0.157 0.141 rg 1 0 0 1 68 209.2 Tm (contains the site) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 551.2 297.8 564.7] /Border [0 0 0] /A << /S /URI /URI (https://github.com/ClutchMaster98/nepal-country-guide) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 516.9 297.8 530.4] /Border [0 0 0] /A << /S /URI /URI (https://clutchmaster98.github.io/nepal-country-guide/) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [68.0 397.8 414.8 411.3] /Border [0 0 0] /A << /S /URI /URI (https://clutchmaster98.github.io/nepal-country-guide/project-creation-report.pdf) >> >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 15 0 R /Annots [16 0 R 17 0 R 18 0 R] >>
+endobj
+20 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000238 00000 n 
+0000000309 00000 n 
+0000004221 00000 n 
+0000004367 00000 n 
+0000008787 00000 n 
+0000008943 00000 n 
+0000009106 00000 n 
+0000009291 00000 n 
+0000009460 00000 n 
+0000009696 00000 n 
+0000009865 00000 n 
+0000010062 00000 n 
+0000013630 00000 n 
+0000013805 00000 n 
+0000013980 00000 n 
+0000014182 00000 n 
+0000014361 00000 n 
+trailer
+<< /Size 21 /Root 20 0 R >>
+startxref
+14411
+%%EOF
